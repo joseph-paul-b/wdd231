@@ -102,77 +102,44 @@
             </div>
 
         </section>
-      <!-- ---------- Learning Interest Form ---------- -->
 
-<section class="learning-form">
+        <!-- ---------- Learning Interest Form ---------- -->
 
-    <h2>Choose Your Learning Interest</h2>
+        <section class="learning-form">
 
-    <p>
-        Tell us which health topics you would like to learn
-        more about.
-    </p>
+            <h2>Choose Your Learning Interest</h2>
 
-    <form action="form-action.html" method="GET">
+            <p>
+                Tell us which health topics you would like to learn
+                more about.
+            </p>
 
-        <label for="visitor-name">Your Name</label>
-        <input type="text" id="visitor-name" name="name" required>
+            <form action="form-action.html" method="GET">
 
-        <label for="visitor-email">Email Address</label>
-        <input type="email" id="visitor-email" name="email" required>
+                <label for="visitor-name">Your Name</label>
+                <input type="text" id="visitor-name" name="name" required>
 
-        <label for="learning-topic">Choose a Learning Topic</label>
-        <select id="learning-topic" name="topic" required>
-            <option value="">Select a topic</option>
-            <option value="Human Body">Understanding the Human Body</option>
-            <option value="Diseases">Understanding Diseases</option>
-            <option value="Prevention">Health and Disease Prevention</option>
-        </select>
+                <label for="visitor-email">Email Address</label>
+                <input type="email" id="visitor-email" name="email" required>
 
-        <label for="visitor-message">What would you like to learn?</label>
-        <textarea id="visitor-message" name="message" rows="5" required></textarea>
+                <label for="learning-topic">Choose a Learning Topic</label>
 
-        <button type="submit" class="button">Submit Interest</button>
+                <select id="learning-topic" name="topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="Human Body">Understanding the Human Body</option>
+                    <option value="Diseases">Understanding Diseases</option>
+                    <option value="Prevention">Health and Disease Prevention</option>
+                </select>
+              <p id="topic-description"></p>
+                <label for="visitor-message">What would you like to learn?</label>
+                <textarea id="visitor-message" name="message" rows="5" required></textarea>
 
-    </form>
+                <button type="submit" class="button">Submit Interest</button>
 
-</section>
-     <!-- Learning Interest Form -->
+            </form>
 
-<section class="learning-form">
+        </section>
 
-    <h2>Choose Your Learning Interest</h2>
-
-    <p>
-        Tell us which health topics you would like to learn
-        more about.
-    </p>
-
-    <form action="form-action.html" method="GET">
-
-        <label for="visitor-name">Your Name</label>
-        <input type="text" id="visitor-name" name="name" required>
-
-        <label for="visitor-email">Email Address</label>
-        <input type="email" id="visitor-email" name="email" required>
-
-        <label for="learning-topic">Choose a Learning Topic</label>
-
-        <select id="learning-topic" name="topic" required>
-            <option value="">Select a topic</option>
-            <option value="Human Body">Understanding the Human Body</option>
-            <option value="Diseases">Understanding Diseases</option>
-            <option value="Prevention">Health and Disease Prevention</option>
-        </select>
-
-        <label for="visitor-message">What would you like to learn?</label>
-        <textarea id="visitor-message" name="message" rows="5" required></textarea>
-
-        <button type="submit" class="button">Submit Interest</button>
-
-    </form>
-
-</section>
         <section class="learning-resources">
 
             <h2>Continue Learning</h2>
@@ -209,6 +176,7 @@
 
     <script src="js/main.js" defer></script>
     <script src="js/footer.js" defer></script>
+    <script src="js/learning.js" defer></script>
 
 </body>
 </html>
