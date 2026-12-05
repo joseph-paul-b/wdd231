@@ -1,0 +1,346 @@
+/* ---------- General Styles ---------- */
+
+:root {
+    --primary-color: #164E63;
+    --secondary-color: #0F766E;
+    --light-color: #F0FDFA;
+    --text-color: #334155;
+    --white-color: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--light-color);
+}
+
+h1, h2, h3 {
+    font-family: 'Lora', serif;
+    color: var(--primary-color);
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- Header ---------- */
+
+header {
+    background-color: var(--white-color);
+    padding: 1rem;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+#menu-button {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav.open {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    padding: 0.7rem;
+}
+
+nav a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--secondary-color);
+}
+
+/* ---------- Hero Section ---------- */
+
+.hero {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.hero h1 {
+    color: var(--white-color);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    margin-bottom: 2rem;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.button:hover {
+    background-color: #115E59;
+}
+
+/* ---------- Featured Conditions ---------- */
+
+.featured {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.featured h2,
+.categories h2,
+.learning h2 {
+    margin-bottom: 1rem;
+}
+
+.featured > p,
+.categories > p,
+.learning > p {
+    margin-bottom: 2rem;
+}
+
+.featured-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.condition-card {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #D1E5E2;
+    text-align: left;
+}
+
+.condition-card h3 {
+    margin-bottom: 1rem;
+}
+
+.condition-card p {
+    margin-bottom: 1rem;
+}
+
+.condition-card a {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+/* ---------- Categories ---------- */
+
+.categories {
+    padding: 3rem 1rem;
+    text-align: center;
+    background-color: var(--white-color);
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.category-list a {
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.category-list a:hover {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+}
+
+/* ---------- Learning Section ---------- */
+
+.learning {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+footer a {
+    display: inline-block;
+    color: var(--white-color);
+    margin-top: 0.5rem;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* ---------- Conditions Page ---------- */
+
+.page-heading {
+    background-color: var(--light-teal);
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.page-heading h1 {
+    color: var(--medical-blue);
+    margin-bottom: 1rem;
+}
+
+.page-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.conditions-section {
+    padding: 2rem 1rem;
+}
+
+.conditions-section h2 {
+    color: var(--medical-blue);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.conditions-section > p {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.condition-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.condition-card h3 {
+    color: var(--medical-blue);
+    margin-bottom: 1rem;
+}
+
+.condition-card p {
+    color: var(--dark-gray);
+    line-height: 1.6;
+    margin-bottom: 0.8rem;
+}
+
+.condition-card strong {
+    color: var(--teal);
+}
+/* ---------- Search Box ---------- */
+
+#condition-search {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 0.9rem;
+    margin: 1rem auto 2rem;
+    border: 1px solid var(--medical-blue);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+/* ---------- Category Filter ---------- */
+
+#category-filter {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 0.9rem;
+    margin: 1rem auto 2rem;
+    border: 1px solid var(--medical-blue);
+    border-radius: 6px;
+    background-color: var(--white);
+    font-family: inherit;
+    font-size: 1rem;
+}
+/* ---------- Condition Dialog ---------- */
+
+#condition-dialog {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    padding: 2rem;
+    border: none;
+    border-radius: 10px;
+}
+
+#condition-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#condition-dialog h2 {
+    color: var(--medical-blue);
+    margin-bottom: 1rem;
+}
+
+#dialog-content p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+#close-dialog,
+.learn-more-button {
+    background-color: var(--teal);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#close-dialog:hover,
+.learn-more-button:hover {
+    background-color: var(--medical-blue);
+}

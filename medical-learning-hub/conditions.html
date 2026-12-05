@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Conditions | Medical Learning Hub</title>
+    <meta name="description" content="Explore educational information about medical diseases and conditions, including their symptoms, causes, and categories.">
+    <meta name="author" content="Joseph Paul">
+
+    <meta property="og:title" content="Explore Medical Conditions | Medical Learning Hub">
+    <meta property="og:description" content="Learn about different medical conditions, their symptoms, and causes.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/larger.css">
+
+    <script type="module" src="js/conditions.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="site-name">Medical Learning Hub</a>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="conditions.html" aria-current="page">Conditions</a></li>
+                    <li><a href="learning.html">Learning Centre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <h1>Explore Medical Conditions</h1>
+
+            <p>
+                Discover educational information about different diseases
+                and medical conditions, including their symptoms, causes,
+                and effects on the human body.
+            </p>
+        </section>
+
+        <section class="conditions-section">
+
+            <h2>Medical Conditions Library</h2>
+
+            <p>
+                Browse our collection of medical conditions and learn more
+                about how they affect the human body.
+            </p>
+        <label for="condition-search">Search Medical Conditions</label>
+        <input
+         type="search"
+        id="condition-search"
+        placeholder="Search conditions..."
+>       <label for="category-filter">Filter by Category</label>
+
+<select id="category-filter">
+    <option value="all">All Categories</option>
+    <option value="Cardiovascular Diseases">Cardiovascular Diseases</option>
+    <option value="Infectious Diseases">Infectious Diseases</option>
+    <option value="Metabolic Disorders">Metabolic Disorders</option>
+    <option value="Respiratory Diseases">Respiratory Diseases</option>
+    <option value="Blood Disorders">Blood Disorders</option>
+    <option value="Musculoskeletal Conditions">Musculoskeletal Conditions</option>
+    <option value="Neurological Conditions">Neurological Conditions</option>
+    <option value="Kidney Diseases">Kidney Diseases</option>
+    <option value="Mental Health Conditions">Mental Health Conditions</option>
+</select>
+            <div id="conditions-container" class="featured-cards">
+                <p>Loading medical conditions...</p>
+            </div>
+
+        </section>
+    <!-- ---------- Condition Details Dialog ---------- -->
+
+<dialog id="condition-dialog" aria-labelledby="dialog-title">
+
+    <h2 id="dialog-title">Condition Details</h2>
+
+    <div id="dialog-content"></div>
+
+    <button id="close-dialog" type="button">Close</button>
+
+</dialog>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Joseph Paul | Medical Learning Hub</p>
+        <a href="attributions.html">Attributions</a>
+    </footer>
+
+</body>
+</html>

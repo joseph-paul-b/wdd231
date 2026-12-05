@@ -1,0 +1,84 @@
+/* ---------- Larger Screens ---------- */
+
+@media screen and (min-width: 700px) {
+
+    /* Header */
+
+    header {
+        padding: 1rem 5%;
+    }
+
+    .header-content {
+        flex-wrap: nowrap;
+    }
+
+    /* Navigation */
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    nav li {
+        padding: 0;
+    }
+
+    /* Homepage */
+
+    .hero {
+        padding: 5rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .featured {
+        padding: 3rem 5%;
+    }
+
+    .featured-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .categories {
+        padding: 3rem 5%;
+    }
+
+    .category-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .learning {
+        padding: 3rem 5%;
+    }
+
+    /* Conditions Page */
+
+    .page-heading {
+        padding: 4rem 2rem;
+    }
+
+    .conditions-section {
+        padding: 3rem 5%;
+    }
+
+    #conditions-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .condition-card {
+        padding: 1.5rem;
+    }
+
+}

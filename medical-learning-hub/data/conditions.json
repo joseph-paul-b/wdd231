@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "Diabetes",
+        "category": "Metabolic Disorders",
+        "summary": "Diabetes is a condition that affects how the body regulates blood sugar.",
+        "symptoms": "Increased thirst, frequent urination, tiredness, and blurred vision.",
+        "causes": "It develops when the body does not produce enough insulin or cannot use insulin effectively."
+    },
+    {
+        "id": 2,
+        "name": "Hypertension",
+        "category": "Cardiovascular Diseases",
+        "summary": "Hypertension is a condition in which blood pressure remains higher than normal.",
+        "symptoms": "It often has no noticeable symptoms, but some people experience headaches or dizziness.",
+        "causes": "Risk factors include family history, high salt intake, inactivity, and other health conditions."
+    },
+    {
+        "id": 3,
+        "name": "Malaria",
+        "category": "Infectious Diseases",
+        "summary": "Malaria is an infectious disease caused by parasites transmitted through infected mosquitoes.",
+        "symptoms": "Fever, chills, headache, sweating, and tiredness.",
+        "causes": "It is caused by Plasmodium parasites transmitted through bites from infected female Anopheles mosquitoes."
+    },
+    {
+        "id": 4,
+        "name": "Asthma",
+        "category": "Respiratory Diseases",
+        "summary": "Asthma is a condition that causes inflammation and narrowing of the airways.",
+        "symptoms": "Wheezing, coughing, chest tightness, and difficulty breathing.",
+        "causes": "Triggers may include allergens, air pollution, respiratory infections, and exercise."
+    },
+    {
+        "id": 5,
+        "name": "Tuberculosis",
+        "category": "Infectious Diseases",
+        "summary": "Tuberculosis is an infectious disease that most commonly affects the lungs.",
+        "symptoms": "Persistent cough, chest pain, fever, night sweats, and weight loss.",
+        "causes": "It is caused by bacteria called Mycobacterium tuberculosis."
+    },
+    {
+        "id": 6,
+        "name": "Heart Disease",
+        "category": "Cardiovascular Diseases",
+        "summary": "Heart disease describes several conditions that affect the heart and its function.",
+        "symptoms": "Chest discomfort, shortness of breath, tiredness, and swelling in some cases.",
+        "causes": "Risk factors include high blood pressure, smoking, high cholesterol, and diabetes."
+    },
+    {
+        "id": 7,
+        "name": "Anemia",
+        "category": "Blood Disorders",
+        "summary": "Anemia occurs when the body does not have enough healthy red blood cells or hemoglobin.",
+        "symptoms": "Tiredness, weakness, dizziness, and pale skin.",
+        "causes": "Possible causes include iron deficiency, vitamin deficiencies, blood loss, and inherited conditions."
+    },
+    {
+        "id": 8,
+        "name": "Pneumonia",
+        "category": "Respiratory Diseases",
+        "summary": "Pneumonia is an infection that causes inflammation in the air sacs of one or both lungs.",
+        "symptoms": "Cough, fever, chest pain, and difficulty breathing.",
+        "causes": "It can be caused by bacteria, viruses, or fungi."
+    },
+    {
+        "id": 9,
+        "name": "Arthritis",
+        "category": "Musculoskeletal Conditions",
+        "summary": "Arthritis refers to conditions that cause inflammation and problems in the joints.",
+        "symptoms": "Joint pain, stiffness, swelling, and reduced movement.",
+        "causes": "Causes vary and may include joint wear, autoimmune conditions, and infections."
+    },
+    {
+        "id": 10,
+        "name": "Hepatitis",
+        "category": "Infectious Diseases",
+        "summary": "Hepatitis is inflammation of the liver.",
+        "symptoms": "Fatigue, nausea, abdominal discomfort, and yellowing of the skin or eyes.",
+        "causes": "It may be caused by viruses, alcohol, certain medicines, or autoimmune conditions."
+    },
+    {
+        "id": 11,
+        "name": "Obesity",
+        "category": "Metabolic Disorders",
+        "summary": "Obesity is a complex condition involving excessive body fat that can affect health.",
+        "symptoms": "There may be no obvious symptoms apart from excess body fat, but it can affect movement and breathing.",
+        "causes": "Contributing factors include genetics, environment, diet, activity levels, and some medicines."
+    },
+    {
+        "id": 12,
+        "name": "Migraine",
+        "category": "Neurological Conditions",
+        "summary": "Migraine is a neurological condition that can cause recurring severe headaches.",
+        "symptoms": "Throbbing headache, nausea, and sensitivity to light or sound.",
+        "causes": "It is associated with changes in brain activity and may be triggered by stress, sleep changes, or certain foods."
+    },
+    {
+        "id": 13,
+        "name": "Chronic Kidney Disease",
+        "category": "Kidney Diseases",
+        "summary": "Chronic kidney disease is the gradual loss of kidney function over time.",
+        "symptoms": "Early stages may have no symptoms. Later symptoms can include swelling, tiredness, and changes in urination.",
+        "causes": "Diabetes and high blood pressure are two major causes."
+    },
+    {
+        "id": 14,
+        "name": "Depression",
+        "category": "Mental Health Conditions",
+        "summary": "Depression is a mental health condition that can affect mood, thoughts, and daily activities.",
+        "symptoms": "Persistent sadness, loss of interest, sleep changes, and difficulty concentrating.",
+        "causes": "Contributing factors may include genetics, brain chemistry, life experiences, and health conditions."
+    },
+    {
+        "id": 15,
+        "name": "Stroke",
+        "category": "Neurological Conditions",
+        "summary": "A stroke occurs when blood flow to part of the brain is interrupted or when a blood vessel in the brain ruptures.",
+        "symptoms": "Sudden weakness, facial drooping, speech difficulty, and vision problems.",
+        "causes": "It can result from a blocked blood vessel or bleeding in the brain."
+    }
+]
