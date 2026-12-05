@@ -1,3 +1,5 @@
+// ---------- Import Conditions Data ----------
+import { conditionsFile } from "./data.js";
 // ---------- Get HTML Elements ----------
 
 const conditionsContainer = document.querySelector("#conditions-container");
@@ -22,7 +24,7 @@ async function getConditions() {
 
     try {
 
-        const response = await fetch("data/conditions.json");
+        const response = await fetch(conditionsFile);
 
         allConditions = await response.json();
 
