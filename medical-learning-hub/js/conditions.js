@@ -11,6 +11,11 @@ const closeDialog = document.querySelector("#close-dialog");
 let allConditions = [];
 
 
+// ---------- Get Saved Conditions ----------
+
+let savedConditions = JSON.parse(localStorage.getItem("savedConditions")) || [];
+
+
 // ---------- Get Medical Conditions ----------
 
 async function getConditions() {
@@ -47,7 +52,7 @@ function displayConditions(conditions) {
     }
 
     conditions.forEach(function (condition) {
-
+        
         const card = document.createElement("article");
 
         card.classList.add("condition-card");
@@ -62,9 +67,14 @@ function displayConditions(conditions) {
             <button class="learn-more-button" type="button">
                 Learn More
             </button>
+
+            <button class="save-button" type="button">
+                ${savedConditions.includes(condition.id) ? "Remove from Favorites" : "Save to Favorites"}
+            </button>
         `;
 
         const learnMoreButton = card.querySelector(".learn-more-button");
+        const saveButton = card.querySelector(".save-button");
 
         learnMoreButton.addEventListener("click", function () {
 
@@ -72,9 +82,38 @@ function displayConditions(conditions) {
 
         });
 
+        saveButton.addEventListener("click", function () {
+
+            saveCondition(condition.id);
+
+            displayConditions(conditions);
+
+        });
+
         conditionsContainer.appendChild(card);
 
     });
+
+}
+
+
+// ---------- Save Favorite Conditions ----------
+
+function saveCondition(conditionId) {
+
+    if (savedConditions.includes(conditionId)) {
+
+        savedConditions = savedConditions.filter(function (id) {
+            return id !== conditionId;
+        });
+
+    } else {
+
+        savedConditions.push(conditionId);
+
+    }
+
+    localStorage.setItem("savedConditions", JSON.stringify(savedConditions));
 
 }
 

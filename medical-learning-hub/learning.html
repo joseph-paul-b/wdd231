@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Visit the Medical Learning Hub Learning Centre to explore educational resources about the human body, disease prevention, and medical conditions.">
+
+    <meta name="author" content="Joseph Paul">
+
+    <meta property="og:title" content="Learning Centre | Medical Learning Hub">
+    <meta property="og:description" content="Explore educational resources about the human body and medical conditions.">
+    <meta property="og:type" content="website">
+
+    <title>Learning Centre | Medical Diseases and Conditions Learning Hub</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/larger.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+
+            <a href="index.html" class="logo">
+                Medical Learning Hub
+            </a>
+
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="conditions.html">Conditions</a></li>
+                    <li><a href="learning.html" aria-current="page">Learning Centre</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <h1>Medical Learning Centre</h1>
+
+            <p>
+                Expand your knowledge of the human body, medical conditions,
+                and general health education through our learning resources.
+            </p>
+        </section>
+
+        <section class="learning-topics">
+
+            <h2>Explore Health Topics</h2>
+
+            <p>
+                Learn about important areas of health and understand
+                how different systems of the human body work.
+            </p>
+
+            <div class="learning-cards">
+
+                <article class="learning-card">
+                    <h3>Understanding the Human Body</h3>
+
+                    <p>
+                        Explore the major systems of the human body,
+                        including the respiratory, digestive,
+                        cardiovascular, and nervous systems.
+                    </p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Understanding Diseases</h3>
+
+                    <p>
+                        Discover how diseases develop, their common
+                        causes, symptoms, risk factors, and how
+                        they can affect different organs.
+                    </p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Health and Disease Prevention</h3>
+
+                    <p>
+                        Learn about general health education,
+                        healthy habits, hygiene, and the importance
+                        of understanding disease prevention.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+      <!-- ---------- Learning Interest Form ---------- -->
+
+<section class="learning-form">
+
+    <h2>Choose Your Learning Interest</h2>
+
+    <p>
+        Tell us which health topics you would like to learn
+        more about.
+    </p>
+
+    <form action="form-action.html" method="GET">
+
+        <label for="visitor-name">Your Name</label>
+        <input type="text" id="visitor-name" name="name" required>
+
+        <label for="visitor-email">Email Address</label>
+        <input type="email" id="visitor-email" name="email" required>
+
+        <label for="learning-topic">Choose a Learning Topic</label>
+        <select id="learning-topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="Human Body">Understanding the Human Body</option>
+            <option value="Diseases">Understanding Diseases</option>
+            <option value="Prevention">Health and Disease Prevention</option>
+        </select>
+
+        <label for="visitor-message">What would you like to learn?</label>
+        <textarea id="visitor-message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="button">Submit Interest</button>
+
+    </form>
+
+</section>
+     <!-- Learning Interest Form -->
+
+<section class="learning-form">
+
+    <h2>Choose Your Learning Interest</h2>
+
+    <p>
+        Tell us which health topics you would like to learn
+        more about.
+    </p>
+
+    <form action="form-action.html" method="GET">
+
+        <label for="visitor-name">Your Name</label>
+        <input type="text" id="visitor-name" name="name" required>
+
+        <label for="visitor-email">Email Address</label>
+        <input type="email" id="visitor-email" name="email" required>
+
+        <label for="learning-topic">Choose a Learning Topic</label>
+
+        <select id="learning-topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="Human Body">Understanding the Human Body</option>
+            <option value="Diseases">Understanding Diseases</option>
+            <option value="Prevention">Health and Disease Prevention</option>
+        </select>
+
+        <label for="visitor-message">What would you like to learn?</label>
+        <textarea id="visitor-message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="button">Submit Interest</button>
+
+    </form>
+
+</section>
+        <section class="learning-resources">
+
+            <h2>Continue Learning</h2>
+
+            <p>
+                Explore our medical conditions library to discover
+                educational information about different diseases
+                and their effects on the human body.
+            </p>
+
+            <a href="conditions.html" class="button">
+                Explore Medical Conditions
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Joseph Paul</p>
+
+        <p>Medical Diseases and Conditions Learning Hub</p>
+
+        <p>WDD231 - Web Frontend Development I</p>
+
+        <p>Lagos, Nigeria</p>
+
+        <p>Last Modified: <span id="last-modified"></span></p>
+
+        <div class="footer-links">
+            <a href="attributions.html">Attributions</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/footer.js" defer></script>
+
+</body>
+</html>

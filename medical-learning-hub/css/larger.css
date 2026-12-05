@@ -82,3 +82,16 @@
     }
 
 }
+    /* Learning Centre */
+
+    .learning-topics {
+        padding: 3rem 5%;
+    }
+
+    .learning-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .learning-resources {
+        padding: 4rem 2rem;
+    }
