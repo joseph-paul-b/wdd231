@@ -239,7 +239,7 @@ footer a:hover {
 }
 
 .page-heading h1 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
@@ -254,7 +254,7 @@ footer a:hover {
 }
 
 .conditions-section h2 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     text-align: center;
     margin-bottom: 1rem;
 }
@@ -265,7 +265,7 @@ footer a:hover {
 }
 
 .condition-card {
-    background-color: var(--white);
+    background-color: var(--white-color);
     padding: 1.5rem;
     border-radius: 10px;
     border: 1px solid #e2e8f0;
@@ -273,18 +273,18 @@ footer a:hover {
 }
 
 .condition-card h3 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
 .condition-card p {
-    color: var(--dark-gray);
+    color: var(--text-color);
     line-height: 1.6;
     margin-bottom: 0.8rem;
 }
 
 .condition-card strong {
-    color: var(--teal);
+    color: var(--secondary-color);
 }
 /* ---------- Search Box ---------- */
 
@@ -294,7 +294,7 @@ footer a:hover {
     max-width: 500px;
     padding: 0.9rem;
     margin: 1rem auto 2rem;
-    border: 1px solid var(--medical-blue);
+    border: 1px solid var(--primary-color);
     border-radius: 6px;
     font-family: inherit;
     font-size: 1rem;
@@ -307,9 +307,9 @@ footer a:hover {
     max-width: 500px;
     padding: 0.9rem;
     margin: 1rem auto 2rem;
-    border: 1px solid var(--medical-blue);
+    border: 1px solid var(--primary-color);
     border-radius: 6px;
-    background-color: var(--white);
+    background-color: var(--white-color);
     font-family: inherit;
     font-size: 1rem;
 }
@@ -329,7 +329,7 @@ footer a:hover {
 }
 
 #condition-dialog h2 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
@@ -340,8 +340,8 @@ footer a:hover {
 
 #close-dialog,
 .learn-more-button {
-    background-color: var(--teal);
-    color: var(--white);
+    background-color: var(--secondary-color);
+    color: var(--white-color);
     border: none;
     padding: 0.8rem 1.2rem;
     border-radius: 5px;
@@ -351,13 +351,13 @@ footer a:hover {
 
 #close-dialog:hover,
 .learn-more-button:hover {
-    background-color: var(--medical-blue);
+    background-color: var(--primary-color);
 }
 /* ---------- Save Favorites Button ---------- */
 
 .save-button {
-    background-color: var(--medical-blue);
-    color: var(--white);
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     padding: 0.8rem 1.2rem;
     margin-top: 0.8rem;
@@ -367,7 +367,7 @@ footer a:hover {
 }
 
 .save-button:hover {
-    background-color: var(--teal);
+    background-color: var(--secondary-color);
 }
 /* ---------- Learning Centre ---------- */
 
@@ -378,7 +378,7 @@ footer a:hover {
 
 .learning-topics h2,
 .learning-resources h2 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
@@ -395,7 +395,7 @@ footer a:hover {
 }
 
 .learning-card {
-    background-color: var(--white);
+    background-color: var(--white-color);
     padding: 1.5rem;
     border: 1px solid #e2e8f0;
     border-radius: 10px;
@@ -403,12 +403,12 @@ footer a:hover {
 }
 
 .learning-card h3 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
 .learning-card p {
-    color: var(--dark-gray);
+    color: var(--text-color);
     line-height: 1.7;
 }
 
@@ -427,11 +427,11 @@ footer a:hover {
 
 .learning-form {
     padding: 2rem 1rem;
-    background-color: var(--white);
+    background-color: var(--white-color);
 }
 
 .learning-form h2 {
-    color: var(--medical-blue);
+    color: var(--primary-color);
     text-align: center;
     margin-bottom: 1rem;
 }
@@ -459,7 +459,7 @@ footer a:hover {
     width: 100%;
     padding: 0.9rem;
     margin-bottom: 1.2rem;
-    border: 1px solid var(--dark-gray);
+    border: 1px solid var(--text-color);
     border-radius: 5px;
     font-family: inherit;
     font-size: 1rem;
