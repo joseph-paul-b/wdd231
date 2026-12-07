@@ -5,7 +5,8 @@
         "category": "Metabolic Disorders",
         "summary": "Diabetes is a condition that affects how the body regulates blood sugar.",
         "symptoms": "Increased thirst, frequent urination, tiredness, and blurred vision.",
-        "causes": "It develops when the body does not produce enough insulin or cannot use insulin effectively."
+        "causes": "It develops when the body does not produce enough insulin or cannot use insulin effectively.",
+        "image": "images/diabetes.svg"
     },
     {
         "id": 2,
@@ -13,7 +14,8 @@
         "category": "Cardiovascular Diseases",
         "summary": "Hypertension is a condition in which blood pressure remains higher than normal.",
         "symptoms": "It often has no noticeable symptoms, but some people experience headaches or dizziness.",
-        "causes": "Risk factors include family history, high salt intake, inactivity, and other health conditions."
+        "causes": "Risk factors include family history, high salt intake, inactivity, and other health conditions.",
+        "image": "images/hypertension.svg"
     },
     {
         "id": 3,
@@ -21,7 +23,8 @@
         "category": "Infectious Diseases",
         "summary": "Malaria is an infectious disease caused by parasites transmitted through infected mosquitoes.",
         "symptoms": "Fever, chills, headache, sweating, and tiredness.",
-        "causes": "It is caused by Plasmodium parasites transmitted through bites from infected female Anopheles mosquitoes."
+        "causes": "It is caused by Plasmodium parasites transmitted through bites from infected female Anopheles mosquitoes.",
+        "image": "images/malaria.svg"
     },
     {
         "id": 4,
@@ -29,7 +32,8 @@
         "category": "Respiratory Diseases",
         "summary": "Asthma is a condition that causes inflammation and narrowing of the airways.",
         "symptoms": "Wheezing, coughing, chest tightness, and difficulty breathing.",
-        "causes": "Triggers may include allergens, air pollution, respiratory infections, and exercise."
+        "causes": "Triggers may include allergens, air pollution, respiratory infections, and exercise.",
+        "image": "images/asthma.svg"
     },
     {
         "id": 5,
@@ -37,7 +41,8 @@
         "category": "Infectious Diseases",
         "summary": "Tuberculosis is an infectious disease that most commonly affects the lungs.",
         "symptoms": "Persistent cough, chest pain, fever, night sweats, and weight loss.",
-        "causes": "It is caused by bacteria called Mycobacterium tuberculosis."
+        "causes": "It is caused by bacteria called Mycobacterium tuberculosis.",
+        "image": "images/tuberculosis.svg"
     },
     {
         "id": 6,
@@ -45,7 +50,8 @@
         "category": "Cardiovascular Diseases",
         "summary": "Heart disease describes several conditions that affect the heart and its function.",
         "symptoms": "Chest discomfort, shortness of breath, tiredness, and swelling in some cases.",
-        "causes": "Risk factors include high blood pressure, smoking, high cholesterol, and diabetes."
+        "causes": "Risk factors include high blood pressure, smoking, high cholesterol, and diabetes.",
+        "image": "images/heart-disease.svg"
     },
     {
         "id": 7,
@@ -53,7 +59,8 @@
         "category": "Blood Disorders",
         "summary": "Anemia occurs when the body does not have enough healthy red blood cells or hemoglobin.",
         "symptoms": "Tiredness, weakness, dizziness, and pale skin.",
-        "causes": "Possible causes include iron deficiency, vitamin deficiencies, blood loss, and inherited conditions."
+        "causes": "Possible causes include iron deficiency, vitamin deficiencies, blood loss, and inherited conditions.",
+        "image": "images/anemia.svg"
     },
     {
         "id": 8,
@@ -61,7 +68,8 @@
         "category": "Respiratory Diseases",
         "summary": "Pneumonia is an infection that causes inflammation in the air sacs of one or both lungs.",
         "symptoms": "Cough, fever, chest pain, and difficulty breathing.",
-        "causes": "It can be caused by bacteria, viruses, or fungi."
+        "causes": "It can be caused by bacteria, viruses, or fungi.",
+        "image": "images/pneumonia.svg"
     },
     {
         "id": 9,
@@ -69,7 +77,8 @@
         "category": "Musculoskeletal Conditions",
         "summary": "Arthritis refers to conditions that cause inflammation and problems in the joints.",
         "symptoms": "Joint pain, stiffness, swelling, and reduced movement.",
-        "causes": "Causes vary and may include joint wear, autoimmune conditions, and infections."
+        "causes": "Causes vary and may include joint wear, autoimmune conditions, and infections.",
+        "image": "images/arthritis.svg"
     },
     {
         "id": 10,
@@ -77,7 +86,8 @@
         "category": "Infectious Diseases",
         "summary": "Hepatitis is inflammation of the liver.",
         "symptoms": "Fatigue, nausea, abdominal discomfort, and yellowing of the skin or eyes.",
-        "causes": "It may be caused by viruses, alcohol, certain medicines, or autoimmune conditions."
+        "causes": "It may be caused by viruses, alcohol, certain medicines, or autoimmune conditions.",
+        "image": "images/hepatitis.svg"
     },
     {
         "id": 11,
@@ -85,7 +95,8 @@
         "category": "Metabolic Disorders",
         "summary": "Obesity is a complex condition involving excessive body fat that can affect health.",
         "symptoms": "There may be no obvious symptoms apart from excess body fat, but it can affect movement and breathing.",
-        "causes": "Contributing factors include genetics, environment, diet, activity levels, and some medicines."
+        "causes": "Contributing factors include genetics, environment, diet, activity levels, and some medicines.",
+        "image": "images/obesity.svg"
     },
     {
         "id": 12,
@@ -93,7 +104,8 @@
         "category": "Neurological Conditions",
         "summary": "Migraine is a neurological condition that can cause recurring severe headaches.",
         "symptoms": "Throbbing headache, nausea, and sensitivity to light or sound.",
-        "causes": "It is associated with changes in brain activity and may be triggered by stress, sleep changes, or certain foods."
+        "causes": "It is associated with changes in brain activity and may be triggered by stress, sleep changes, or certain foods.",
+        "image": "images/migraine.svg"
     },
     {
         "id": 13,
@@ -101,7 +113,8 @@
         "category": "Kidney Diseases",
         "summary": "Chronic kidney disease is the gradual loss of kidney function over time.",
         "symptoms": "Early stages may have no symptoms. Later symptoms can include swelling, tiredness, and changes in urination.",
-        "causes": "Diabetes and high blood pressure are two major causes."
+        "causes": "Diabetes and high blood pressure are two major causes.",
+        "image": "images/kidney-disease.svg"
     },
     {
         "id": 14,
@@ -109,7 +122,8 @@
         "category": "Mental Health Conditions",
         "summary": "Depression is a mental health condition that can affect mood, thoughts, and daily activities.",
         "symptoms": "Persistent sadness, loss of interest, sleep changes, and difficulty concentrating.",
-        "causes": "Contributing factors may include genetics, brain chemistry, life experiences, and health conditions."
+        "causes": "Contributing factors may include genetics, brain chemistry, life experiences, and health conditions.",
+        "image": "images/depression.svg"
     },
     {
         "id": 15,
@@ -117,6 +131,7 @@
         "category": "Neurological Conditions",
         "summary": "A stroke occurs when blood flow to part of the brain is interrupted or when a blood vessel in the brain ruptures.",
         "symptoms": "Sudden weakness, facial drooping, speech difficulty, and vision problems.",
-        "causes": "It can result from a blocked blood vessel or bleeding in the brain."
+        "causes": "It can result from a blocked blood vessel or bleeding in the brain.",
+        "image": "images/stroke.svg"
     }
 ]

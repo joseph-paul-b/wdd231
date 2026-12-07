@@ -1,5 +1,6 @@
 // ---------- Import Conditions Data ----------
 import { conditionsFile } from "./data.js";
+
 // ---------- Get HTML Elements ----------
 
 const conditionsContainer = document.querySelector("#conditions-container");
@@ -60,6 +61,8 @@ function displayConditions(conditions) {
         card.classList.add("condition-card");
 
         card.innerHTML = `
+            <img src="${condition.image}" alt="${condition.name} medical illustration" width="100" height="100" loading="lazy">
+
             <h3>${condition.name}</h3>
 
             <p><strong>Category:</strong> ${condition.category}</p>
