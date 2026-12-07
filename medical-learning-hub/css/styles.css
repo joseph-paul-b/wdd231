@@ -229,6 +229,15 @@ footer a:hover {
     padding: 3rem 1rem;
 }
 
+/* ---------- Condition Images ---------- */
+.condition-card img {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+
 .page-heading h1 {
     color: var(--medical-blue);
     margin-bottom: 1rem;
