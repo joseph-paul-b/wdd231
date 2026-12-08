@@ -423,6 +423,17 @@ footer a:hover {
     margin: 0 auto 1.5rem;
     line-height: 1.7;
 }
+/* ---------- Learning Card Images ---------- */
+
+.learning-card img {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    height: 160px;
+    object-fit: contain;
+    margin: 0 auto 1rem;
+}
+
 /* ---------- Learning Interest Form ---------- */
 
 .learning-form {

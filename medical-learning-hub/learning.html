@@ -21,10 +21,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 
 <body>
+
+    <!-- ---------- Header ---------- -->
 
     <header>
         <div class="header-content">
@@ -50,14 +53,20 @@
 
     <main>
 
+        <!-- ---------- Page Heading ---------- -->
+
         <section class="page-heading">
+
             <h1>Medical Learning Centre</h1>
 
             <p>
                 Expand your knowledge of the human body, medical conditions,
                 and general health education through our learning resources.
             </p>
+
         </section>
+
+        <!-- ---------- Learning Topics ---------- -->
 
         <section class="learning-topics">
 
@@ -70,7 +79,18 @@
 
             <div class="learning-cards">
 
+                <!-- Human Body Card -->
+
                 <article class="learning-card">
+
+                    <img
+                        src="images/body-systems.jpg"
+                        alt="Illustration showing the major systems of the human body"
+                        width="554"
+                        height="554"
+                        loading="lazy"
+                    >
+
                     <h3>Understanding the Human Body</h3>
 
                     <p>
@@ -78,9 +98,21 @@
                         including the respiratory, digestive,
                         cardiovascular, and nervous systems.
                     </p>
+
                 </article>
 
+                <!-- Diseases Card -->
+
                 <article class="learning-card">
+
+                    <img
+                        src="images/internal-organs.jpg"
+                        alt="Medical illustration showing the internal organs of the human body"
+                        width="1042"
+                        height="1242"
+                        loading="lazy"
+                    >
+
                     <h3>Understanding Diseases</h3>
 
                     <p>
@@ -88,9 +120,13 @@
                         causes, symptoms, risk factors, and how
                         they can affect different organs.
                     </p>
+
                 </article>
 
+                <!-- Prevention Card -->
+
                 <article class="learning-card">
+
                     <h3>Health and Disease Prevention</h3>
 
                     <p>
@@ -98,6 +134,7 @@
                         healthy habits, hygiene, and the importance
                         of understanding disease prevention.
                     </p>
+
                 </article>
 
             </div>
@@ -131,7 +168,9 @@
                     <option value="Diseases">Understanding Diseases</option>
                     <option value="Prevention">Health and Disease Prevention</option>
                 </select>
-              <p id="topic-description"></p>
+
+                <p id="topic-description"></p>
+
                 <label for="visitor-message">What would you like to learn?</label>
                 <textarea id="visitor-message" name="message" rows="5" required></textarea>
 
@@ -140,6 +179,8 @@
             </form>
 
         </section>
+
+        <!-- ---------- Learning Resources ---------- -->
 
         <section class="learning-resources">
 
@@ -159,7 +200,10 @@
 
     </main>
 
+    <!-- ---------- Footer ---------- -->
+
     <footer>
+
         <p>&copy; <span id="current-year"></span> Joseph Paul</p>
 
         <p>Medical Diseases and Conditions Learning Hub</p>
@@ -173,6 +217,7 @@
         <div class="footer-links">
             <a href="attributions.html">Attributions</a>
         </div>
+
     </footer>
 
     <script src="js/main.js" defer></script>
