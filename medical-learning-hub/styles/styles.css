@@ -148,23 +148,38 @@ nav a[aria-current="page"] {
     gap: 1.5rem;
 }
 
+/* ---------- Condition Cards ---------- */
+
 .condition-card {
     background-color: var(--white-color);
     padding: 1.5rem;
-    border-radius: 8px;
-    border: 1px solid #D1E5E2;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     text-align: left;
 }
 
+.condition-card img {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+
 .condition-card h3 {
+    color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
 .condition-card p {
-    margin-bottom: 1rem;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 0.8rem;
 }
 
-.condition-card a {
+.condition-card a,
+.condition-card strong {
     color: var(--secondary-color);
     font-weight: 700;
 }
@@ -221,21 +236,13 @@ footer a {
 footer a:hover {
     text-decoration: underline;
 }
+
 /* ---------- Conditions Page ---------- */
 
 .page-heading {
-    background-color: var(--light-teal);
+    background-color: var(--light-color);
     text-align: center;
     padding: 3rem 1rem;
-}
-
-/* ---------- Condition Images ---------- */
-.condition-card img {
-    display: block;
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
-    margin-bottom: 1rem;
 }
 
 .page-heading h1 {
@@ -264,28 +271,6 @@ footer a:hover {
     margin-bottom: 2rem;
 }
 
-.condition-card {
-    background-color: var(--white-color);
-    padding: 1.5rem;
-    border-radius: 10px;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-.condition-card h3 {
-    color: var(--primary-color);
-    margin-bottom: 1rem;
-}
-
-.condition-card p {
-    color: var(--text-color);
-    line-height: 1.6;
-    margin-bottom: 0.8rem;
-}
-
-.condition-card strong {
-    color: var(--secondary-color);
-}
 /* ---------- Search Box ---------- */
 
 #condition-search {
@@ -299,6 +284,7 @@ footer a:hover {
     font-family: inherit;
     font-size: 1rem;
 }
+
 /* ---------- Category Filter ---------- */
 
 #category-filter {
@@ -313,6 +299,7 @@ footer a:hover {
     font-family: inherit;
     font-size: 1rem;
 }
+
 /* ---------- Condition Dialog ---------- */
 
 #condition-dialog {
@@ -353,6 +340,7 @@ footer a:hover {
 .learn-more-button:hover {
     background-color: var(--primary-color);
 }
+
 /* ---------- Save Favorites Button ---------- */
 
 .save-button {
@@ -369,6 +357,7 @@ footer a:hover {
 .save-button:hover {
     background-color: var(--secondary-color);
 }
+
 /* ---------- Learning Centre ---------- */
 
 .learning-topics {
@@ -413,7 +402,7 @@ footer a:hover {
 }
 
 .learning-resources {
-    background-color: var(--light-teal);
+    background-color: var(--light-color);
     padding: 3rem 1rem;
     text-align: center;
 }
@@ -423,6 +412,7 @@ footer a:hover {
     margin: 0 auto 1.5rem;
     line-height: 1.7;
 }
+
 /* ---------- Learning Card Images ---------- */
 
 .learning-card img {
